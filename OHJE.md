@@ -41,6 +41,14 @@ Kun lisäät kuvan palvelimelle, se näkyy kaikille pelaajille noin 10 minuutiss
    ```json
    {"week": "2026-W52", "pictures": ["joulukuusi", "kettu", "revontulet", "joutsen", "linna"]},
    ```
+   **Teemaviikolle** nimi ja seitsemän kuvaa `"themes"`-listaan (listan voi lisätä tiedoston loppuun
+   `"weekly"`-listan perään, katso valmis `manifest.json`):
+   ```json
+   {"week": "2026-W51", "title": "Joulu", "pictures": ["joulukuusi", "kettu", "revontulet", "joutsen", "linna", "majakka", "ruska"]},
+   ```
+   Viikko, jolle on teema, on aina teemaviikko. Muuten viikkotapahtumat vuorottelevat maanantaisin:
+   teemaviikko, tähtijahti, nopeusviikko, turnausviikko. Jos teemaviikolle ei ole teemaa palvelimella,
+   peli käyttää omaa teemaansa pelin kuvista.
 7. Paina **Commit changes**. Valmis: pelaajat saavat kuvan noin 10 minuutissa.
 
 ### JSON-vinkit

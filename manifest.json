@@ -84,5 +84,9 @@
     {"week": "2026-W51", "pictures": ["jarvi", "perhonen", "joutsen", "kirsikankukat", "sudenkorento"]},
     {"week": "2026-W52", "pictures": ["jarvi", "kolibri", "riikinkukko", "laventeli", "sammakko"]},
     {"week": "2026-W53", "pictures": ["linnunrata", "riisiterassit", "kirsikankukat", "riikinkukko", "tulppaanit"]}
+  ],
+  "themes": [
+    {"week": "2026-W49", "title": "Linnut", "pictures": ["pollo", "kolibri", "joutsen", "kuningaskalastaja", "ara", "riikinkukko", "tuulimylly"]},
+    {"week": "2026-W53", "title": "Meri ja vesi", "pictures": ["majakka", "purjealus", "vesiputous", "ranta", "meduusa", "simpukka", "auringonlasku2"]}
   ]
 }
