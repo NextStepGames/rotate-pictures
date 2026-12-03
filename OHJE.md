@@ -101,5 +101,5 @@ kuvaa samasta listasta eri kohdasta. Näin kuvia riittää koko vuodeksi, eikä 
 - **Älä poista vanhoja kuvia** heti: arkistosta voi pelata vanhoja päiviä. Puhelimet siivoavat itse yli 45 päivää vanhat kuvat.
 - Älä järjestä vuodenajan listaa uudelleen kesken vuodenajan: lisää uudet kuvat loppuun.
 
-Valmiissa `manifest.json`-tiedostossa on kaikki 40 pelin omaa ilmaista kuvaa jaettuna vuodenaikoihin (8–12 kuvaa
-kuhunkin) ja julkaisupäivänä 29.11.2026. Lisää vuodenaikoihin omia kuvia vapaasti.
+Valmiissa `manifest.json`-tiedostossa on pelin 40 omaa kuvaa ja 81 palvelimen kuvaa jaettuna vuodenaikoihin (28–34 kuvaa
+kuhunkin, tekijät CREDITS.md-tiedostossa) ja julkaisupäivänä 29.11.2026. Lisää vuodenaikoihin omia kuvia vapaasti.
