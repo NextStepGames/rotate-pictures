@@ -9,6 +9,22 @@ Kun lisäät kuvan palvelimelle, se näkyy kaikille pelaajille noin 10 minuutiss
 - Jos päivälle ei ole kuvaa (tai pelaaja on ensimmäisellä kerralla offline), peli käyttää omia kuviaan kuten ennenkin.
 - Manifestissa voi käyttää myös pelin omia kuvia (`"resource"`), joten niitä ei tarvitse ladata palvelimelle.
 
+## Vuodenajat ja julkaisupäivä
+
+Kuvat on jaettu vuodenaikoihin (`"seasons"`): talvi (joulu–helmikuu), kevät, kesä ja syksy. Jokaisena päivänä
+peli ottaa vuodenajan listasta seuraavan kuvan, ja kun lista loppuu, se alkaa alusta. Viikkoturnaus ottaa viisi
+kuvaa samasta listasta eri kohdasta. Näin kuvia riittää koko vuodeksi, eikä aikataulua tarvitse täyttää päivä kerrallaan.
+
+- **Lisää kuva vuodenaikaan**: lisää kuvan id vuodenajan `"pictures"`-listaan. Mitä enemmän kuvia, sitä harvemmin
+  ne toistuvat (esim. 30 kuvaa = sama kuva noin kerran kuukaudessa). Lisää uudet kuvat listan **loppuun**, jotta
+  jo pelatut päivät eivät muutu.
+- **Juhlapäivät** (joulu, uusivuosi, vappu, juhannus...): laita kuva päivälle `"daily"`-listaan. Nimetty päivä
+  menee aina vuodenajan listan edelle. Samoin `"weekly"` tietylle viikolle ja `"themes"` teemaviikoille.
+- **Julkaisupäivä `"startDate"`**: tästä päivästä päivän kuva on #1 ja vuodenaikojen listat alkavat alusta.
+  **Julkaisua varten vaihda se Play-kaupan julkaisupäiväksi** (esim. `"startDate": "2027-03-01"`). Sen voi vaihtaa
+  etukäteen: ennen sitä päivää peli toimii kuten nyt, ja julkaisupäivänä numerointi alkaa alusta. Pelaajien
+  testiaikana tallentuneet päivän kuvan tulokset nollautuvat silloin.
+
 ## Kertaluonteinen käyttöönotto (GitHub Pages, ilmainen)
 
 1. Avaa https://github.com/new (tili NextStepGames)
@@ -46,6 +62,15 @@ Kun lisäät kuvan palvelimelle, se näkyy kaikille pelaajille noin 10 minuutiss
    ```json
    {"week": "2026-W51", "title": "Joulu", "pictures": ["joulukuusi", "kettu", "revontulet", "joutsen", "linna", "majakka", "ruska"]},
    ```
+   **Uusi maailma tasokartalle**: nimi, tyyli ja kymmenen kuvaa `"worlds"`-listaan. Palvelimen maailmat tulevat
+   kartalla pelin kuuden oman maailman jälkeen (taso 61 alkaen), ennen kuin maailmat alkavat alusta ("Meri 2").
+   `"style"` valitsee taustan ja värit: Meri, Metsä, Kaupunki, Vuoret, Aavikko tai Revontulet. Kartan viimeisen
+   tason läpäisystä saa ison arkun. Lisää maailmat aina listan loppuun, jotta pelaajien kartta ei muutu.
+   ```json
+   "worlds": [
+     {"title": "Joulumaa", "style": "Revontulet", "pictures": ["joulukuusi", "kettu", "revontulet", "joutsen", "linna", "majakka", "ruska", "kanjoni", "vuori", "ranta"]}
+   ]
+   ```
    Viikko, jolle on teema, on aina teemaviikko. Muuten viikkotapahtumat vuorottelevat maanantaisin:
    teemaviikko, tähtijahti, nopeusviikko, turnausviikko. Jos teemaviikolle ei ole teemaa palvelimella,
    peli käyttää omaa teemaansa pelin kuvista.
@@ -74,7 +99,7 @@ Kun lisäät kuvan palvelimelle, se näkyy kaikille pelaajille noin 10 minuutiss
   Sama koskee kuluvaa turnausviikkoa.
 - **Älä korvaa kuvatiedostoa samalla nimellä.** Puhelimet muistavat vanhan kuvan. Anna korjatulle kuvalle uusi nimi.
 - **Älä poista vanhoja kuvia** heti: arkistosta voi pelata vanhoja päiviä. Puhelimet siivoavat itse yli 45 päivää vanhat kuvat.
-- Täytä aikataulua etukäteen, esim. kuukausi kerrallaan. Tarkistus näyttää, mitkä seuraavan kahden viikon päivät puuttuvat.
+- Älä järjestä vuodenajan listaa uudelleen kesken vuodenajan: lisää uudet kuvat loppuun.
 
-Valmiissa `manifest.json`-tiedostossa on aikataulu 1.12.2026–3.1.2027 pelin omilla kuvilla ja turnausviikot 49–53.
-Voit vaihtaa niitä omiin kuviisi vapaasti (paitsi kuluvaa päivää ja viikkoa).
+Valmiissa `manifest.json`-tiedostossa on kaikki 40 pelin omaa ilmaista kuvaa jaettuna vuodenaikoihin (8–12 kuvaa
+kuhunkin) ja julkaisupäivänä 29.11.2026. Lisää vuodenaikoihin omia kuvia vapaasti.
