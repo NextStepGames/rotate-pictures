@@ -103,3 +103,7 @@ kuvaa samasta listasta eri kohdasta. Näin kuvia riittää koko vuodeksi, eikä 
 
 Valmiissa `manifest.json`-tiedostossa on pelin 40 omaa kuvaa ja 81 palvelimen kuvaa jaettuna vuodenaikoihin (28–34 kuvaa
 kuhunkin, tekijät CREDITS.md-tiedostossa) ja julkaisupäivänä 29.11.2026. Lisää vuodenaikoihin omia kuvia vapaasti.
+
+## Uutiset ja muut pelit
+
+Turnlen uutisikkunan viestit ja "Muut pelimme" -lista ovat tiedostossa `news.json`. Ohje: [UUTISET.md](UUTISET.md).

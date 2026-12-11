@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "messages": [],
+  "games": [
+    {
+      "id": "tictacroll",
+      "name": "TicTacRoll",
+      "package": "com.NextStepGames.TicTacRoll",
+      "icon": "pelit/tictacroll.png",
+      "text": {
+        "fi": "Ristinolla uudella tavalla. Pelaa kaveria vastaan!",
+        "en": "Tic-tac-toe with a twist. Play against a friend!",
+        "sv": "Tre i rad med en twist. Spela mot en vän!",
+        "de": "Tic-Tac-Toe mit einem Twist. Spiel gegen einen Freund!",
+        "fr": "Le morpion revisité. Joue contre un ami !",
+        "es": "El tres en raya con un giro. ¡Juega contra un amigo!",
+        "it": "Il tris con una sorpresa. Gioca contro un amico!",
+        "pt": "Jogo da velha com uma novidade. Jogue contra um amigo!",
+        "nl": "Boter-kaas-en-eieren met een twist. Speel tegen een vriend!",
+        "pl": "Kółko i krzyżyk w nowej odsłonie. Zagraj z przyjacielem!",
+        "tr": "Farklı bir XOX. Bir arkadaşına karşı oyna!"
+      }
+    },
+    {
+      "id": "treasureairplane",
+      "name": "Treasure Airplane",
+      "package": "com.NextStepGames.TreasureAirplane",
+      "icon": "pelit/treasure-airplane.png",
+      "text": {
+        "fi": "Lennä, kerää aarteita ja väistä pommeja!",
+        "en": "Fly, collect treasure and dodge the bombs!",
+        "sv": "Flyg, samla skatter och undvik bomberna!",
+        "de": "Flieg, sammle Schätze und weich den Bomben aus!",
+        "fr": "Vole, ramasse des trésors et évite les bombes !",
+        "es": "¡Vuela, recoge tesoros y esquiva las bombas!",
+        "it": "Vola, raccogli tesori ed evita le bombe!",
+        "pt": "Voe, pegue tesouros e desvie das bombas!",
+        "nl": "Vlieg, verzamel schatten en ontwijk de bommen!",
+        "pl": "Leć, zbieraj skarby i unikaj bomb!",
+        "tr": "Uç, hazineleri topla ve bombalardan kaç!"
+      }
+    }
+  ]
+}
