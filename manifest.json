@@ -122,7 +122,29 @@
     {"id": "metsapolku-syksylla", "file": "kuvat/metsapolku-syksylla.jpg", "name": "Metsäpolku syksyllä", "author": "Vovogov90", "source": "Wikimedia Commons", "license": "CC0"},
     {"id": "herkkutatti", "file": "kuvat/herkkutatti.jpg", "name": "Herkkutatti", "author": "George Chernilevsky", "source": "Wikimedia Commons", "license": "Public domain"},
     {"id": "tatit", "file": "kuvat/tatit.jpg", "name": "Tatit", "author": "George Chernilevsky", "source": "Wikimedia Commons", "license": "Public domain"},
-    {"id": "siili", "file": "kuvat/siili.jpg", "name": "Siili", "author": "Mikepaul", "source": "Wikimedia Commons", "license": "CC BY 3.0"}
+    {"id": "siili", "file": "kuvat/siili.jpg", "name": "Siili", "author": "Mikepaul", "source": "Wikimedia Commons", "license": "CC BY 3.0"},
+    {"id": "aitta-lumessa", "file": "kuvat/aitta-lumessa.jpg", "name": "Aitta lumessa", "author": "Ethan Sykes", "source": "Wikimedia Commons", "license": "CC0"},
+    {"id": "punarinta-lumessa", "file": "kuvat/punarinta-lumessa.jpg", "name": "Punarinta lumessa", "author": "Alexis Lours", "source": "Wikimedia Commons", "license": "CC BY 4.0"},
+    {"id": "tilhi-pihlajanmarjoilla", "file": "kuvat/tilhi-pihlajanmarjoilla.jpg", "name": "Tilhi pihlajanmarjoilla", "author": "USFWSAlaska", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "punainen-majakka-talvella", "file": "kuvat/punainen-majakka-talvella.jpg", "name": "Punainen majakka", "author": "Rachel Kramer from Grandville, MI, United States", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "jainen-majakka", "file": "kuvat/jainen-majakka.jpg", "name": "Jäinen majakka", "author": "Wayne Silver", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "punatulkku-oksalla", "file": "kuvat/punatulkku-oksalla.jpg", "name": "Punatulkku oksalla", "author": "caroline legg", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "riisitunturi", "file": "kuvat/riisitunturi.jpg", "name": "Riisitunturi", "author": "Ninara", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "joulupallot", "file": "kuvat/joulupallot.jpg", "name": "Joulupallot", "author": "Airman 1st Class Samantha Meadors", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "kultaiset-joulupallot", "file": "kuvat/kultaiset-joulupallot.jpg", "name": "Kultaiset joulupallot", "author": "Kris de Curtis", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "piparkakkutalo", "file": "kuvat/piparkakkutalo.jpg", "name": "Piparkakkutalo", "author": "Jernej Furman from Maribor, Slovenia", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "tahtipiparit", "file": "kuvat/tahtipiparit.jpg", "name": "Tähtipiparit", "author": "Marek Ślusarczyk (Tupungato)", "source": "Wikimedia Commons", "license": "CC BY 3.0"},
+    {"id": "hallstatt-talvella", "file": "kuvat/hallstatt-talvella.jpg", "name": "Hallstatt talvella", "author": "Daniela Castro", "source": "Wikimedia Commons", "license": "CC0"},
+    {"id": "punaiset-ladot-talvella", "file": "kuvat/punaiset-ladot-talvella.jpg", "name": "Punaiset ladot talvella", "author": "Ximonic (Simo Räsänen)", "source": "Wikimedia Commons", "license": "CC BY 4.0"},
+    {"id": "lumiukot", "file": "kuvat/lumiukot.jpg", "name": "Lumiukot", "author": "Greg Schmit", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "punainen-mokki", "file": "kuvat/punainen-mokki.jpg", "name": "Punainen mökki", "author": "Zejo", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "juhannuskokko", "file": "kuvat/juhannuskokko.jpg", "name": "Juhannuskokko", "author": "Ninara", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "kukkaniitty", "file": "kuvat/kukkaniitty.jpg", "name": "Kukkaniitty", "author": "Vitkal", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "laituri", "file": "kuvat/laituri.jpg", "name": "Laituri", "author": "Bengt Nyman", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "mustikoita-metsassa", "file": "kuvat/mustikoita-metsassa.jpg", "name": "Mustikoita metsässä", "author": "janetgraham84new", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "kuumailmapallo", "file": "kuvat/kuumailmapallo.jpg", "name": "Kuumailmapallo", "author": "Bryan Kennedy", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "saaristo", "file": "kuvat/saaristo.jpg", "name": "Saaristo", "author": "Jukka from HELSINKI, Finland", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
+    {"id": "rantakalliot", "file": "kuvat/rantakalliot.jpg", "name": "Rantakalliot", "author": "Jukka from HELSINKI, Finland", "source": "Wikimedia Commons", "license": "CC BY 2.0"}
   ],
   "daily": [
     {"date": "2026-12-01", "picture": "pollo"},
@@ -153,9 +175,9 @@
     {"week": "2026-W51", "pictures": ["joulukoristeet", "kynttilat", "nakyma-mokin-ikkunasta", "jainen-vesiputous", "revontulet-ja-mokki"]}
   ],
   "seasons": [
-    {"name": "Talvi", "months": [12, 1, 2], "pictures": ["jainen-vesiputous", "revontulet-ja-mokki", "talviaamun-aurinko", "joulukoristeet", "kynttilat", "lumiset-vuoret", "talvi-tatralla", "revontulet", "jaavuori", "luminen-kuusikko", "koivikko-talvella", "vuori", "tunturipollo", "tunturipollo-auringossa", "jaakukat", "nakyma-mokin-ikkunasta"]},
+    {"name": "Talvi", "months": [12, 1, 2], "pictures": ["jainen-vesiputous", "aitta-lumessa", "revontulet-ja-mokki", "punarinta-lumessa", "talviaamun-aurinko", "tilhi-pihlajanmarjoilla", "lumiset-vuoret", "punainen-majakka-talvella", "talvi-tatralla", "jainen-majakka", "revontulet", "punatulkku-oksalla", "jaavuori", "riisitunturi", "luminen-kuusikko", "joulupallot", "piparkakkutalo", "kultaiset-joulupallot", "tahtipiparit", "joulukoristeet", "kynttilat", "hallstatt-talvella", "koivikko-talvella", "punaiset-ladot-talvella", "vuori", "lumiukot", "tunturipollo", "tunturipollo-auringossa", "jaakukat", "nakyma-mokin-ikkunasta"]},
     {"name": "Kevät", "months": [3, 4, 5], "pictures": ["tulppaanit", "leppakerttu", "kirsikankukat", "kolibri", "voikukka", "sammakko", "perhonen", "tuulimylly", "ruusu", "riisiterassit", "keltaiset-krookukset", "krookukset", "narsissi", "kirsikan-nuput", "kirsikankukat-2", "omenankukat", "tahtikukat", "keltavuokot", "sinisorsa", "kimalainen", "kimalainen-ja-kukka", "pajunkissat", "punarinta", "punarinta-oksalla", "rapsipelto", "sinikellometsa", "tulppaanipelto", "paasiaismunat", "koristeltu-muna", "kevaan-valkoiset-kukat"]},
-    {"name": "Kesä", "months": [6, 7, 8], "pictures": ["auringonkukka", "ranta", "sudenkorento", "laventeli", "purjealus", "kuningaskalastaja", "meduusa", "vesiputous", "ara", "simpukka", "riikinkukko", "auringonlasku2", "mansikkakori", "mustikanvarpu", "unikot", "auringonkukka-2", "auringonkukat", "rantamokit", "varikkaat-rantamokit", "koralliriutta", "valskarikala", "delfiini", "delfiinit", "vuoristojarvi", "kesakukat", "kesainen-jarvi", "keskiyon-aurinko", "purjeveneet", "purjevene-iltaauringossa", "majakka-illalla", "majakka-auringonlaskussa", "merikilpikonna", "perhonen-laventelilla", "pollo", "kettu", "naali-tunturissa"]},
+    {"name": "Kesä", "months": [6, 7, 8], "pictures": ["auringonkukka", "ranta", "sudenkorento", "laventeli", "purjealus", "kuningaskalastaja", "meduusa", "vesiputous", "ara", "simpukka", "riikinkukko", "auringonlasku2", "mansikkakori", "mustikanvarpu", "unikot", "auringonkukka-2", "auringonkukat", "rantamokit", "varikkaat-rantamokit", "koralliriutta", "valskarikala", "delfiini", "delfiinit", "vuoristojarvi", "kesakukat", "kesainen-jarvi", "keskiyon-aurinko", "purjeveneet", "purjevene-iltaauringossa", "majakka-illalla", "majakka-auringonlaskussa", "merikilpikonna", "perhonen-laventelilla", "pollo", "kettu", "naali-tunturissa", "punainen-mokki", "juhannuskokko", "kukkaniitty", "laituri", "mustikoita-metsassa", "kuumailmapallo", "saaristo", "rantakalliot"]},
     {"name": "Syksy", "months": [9, 10, 11], "pictures": ["ruska", "karpassieni", "jarvi", "kanjoni", "sateenkaari", "tulivuori", "seepra", "hedelmat", "kurpitsat", "omenapuu", "vaahteranlehdet", "ruska-vaahtera", "kantarellit", "puolukat", "sumuinen-joki", "sumuinen-metsa", "orava", "saksanhirvi", "syksyinen-jarvi", "vuoristojarvi-syksylla", "karsakas-tammenterholla", "tammenterhot", "kurpitsalyhdyt", "viinitarhat", "metsapolku-syksylla", "herkkutatti", "tatit", "siili", "hoyryveturi", "majakka", "tunturijanis", "linnunrata"]}
   ],
   "themes": [
