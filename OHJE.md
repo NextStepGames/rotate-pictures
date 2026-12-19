@@ -18,6 +18,9 @@ kuvaa samasta listasta eri kohdasta. Näin kuvia riittää koko vuodeksi, eikä 
 - **Lisää kuva vuodenaikaan**: lisää kuvan id vuodenajan `"pictures"`-listaan. Mitä enemmän kuvia, sitä harvemmin
   ne toistuvat (esim. 30 kuvaa = sama kuva noin kerran kuukaudessa). Lisää uudet kuvat listan **loppuun**, jotta
   jo pelatut päivät eivät muutu.
+- **Kuvan poisto tai järjestyksen muutos**: lukitse ensin jo pelatut päivät `"daily"`-listaan ja kuluvan viikon
+  turnaus `"weekly"`-listaan (niin tehtiin 19.12.2026), muuten menneiden päivien kuvat vaihtuvat. Vältä lähes
+  yksivärisiä kuvia (esim. valkoinen eläin lumessa): 5×5-laudalla palat näyttävät samoilta.
 - **Juhlapäivät** (joulu, uusivuosi, vappu, juhannus...): laita kuva päivälle `"daily"`-listaan. Nimetty päivä
   menee aina vuodenajan listan edelle. Samoin `"weekly"` tietylle viikolle ja `"themes"` teemaviikoille.
 - **Julkaisupäivä `"startDate"`**: tästä päivästä päivän kuva on #1 ja vuodenaikojen listat alkavat alusta.
