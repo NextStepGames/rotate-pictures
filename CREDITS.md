@@ -85,3 +85,25 @@ Kaikki kuvat: Wikimedia Commons, rajattu neliöksi ja pienennetty 1024 × 1024.
 | kuvat/herkkutatti.jpg | George Chernilevsky | Public domain | https://commons.wikimedia.org/wiki/File:Boletus_impolitus_2010_G2.jpg |
 | kuvat/tatit.jpg | George Chernilevsky | Public domain | https://commons.wikimedia.org/wiki/File:Boletus_luridus_2011_G1.jpg |
 | kuvat/siili.jpg | Mikepaul | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:%D0%81%D0%B6%D0%B8%D0%BA._Hedgehog._-_panoramio.jpg |
+| kuvat/aitta-lumessa.jpg | Ethan Sykes | CC0 | https://commons.wikimedia.org/wiki/File:Ethan_Sykes_2017-03-02_(Unsplash).jpg |
+| kuvat/punarinta-lumessa.jpg | Alexis Lours | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:European_Robin_2026_01_06_02.jpg |
+| kuvat/tilhi-pihlajanmarjoilla.jpg | USFWSAlaska | Public domain | https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(50695570636).jpg |
+| kuvat/punainen-majakka-talvella.jpg | Rachel Kramer from Grandville, MI, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Big_Red_basking_in_the_sunset_glow_-_Flickr_-_rkramer62.jpg |
+| kuvat/jainen-majakka.jpg | Wayne Silver | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Grand_Haven_MI_outer_Lighthouse.jpg |
+| kuvat/punatulkku-oksalla.jpg | caroline legg | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Male_Bullfinch_feeding_on_seeds_(49409874927).jpg |
+| kuvat/riisitunturi.jpg | Ninara | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Riisitunturi,_Finland_-_49785448363.jpg |
+| kuvat/joulupallot.jpg | Airman 1st Class Samantha Meadors | Public domain | https://commons.wikimedia.org/wiki/File:Buckley_Attic_open_for_business_141124-F-GJ308-057.jpg |
+| kuvat/kultaiset-joulupallot.jpg | Kris de Curtis | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bolas_navide%C3%B1as.jpg |
+| kuvat/piparkakkutalo.jpg | Jernej Furman from Maribor, Slovenia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Gingerbread_house_on_the_christmas_table_(51785090344).jpg |
+| kuvat/tahtipiparit.jpg | Marek Ślusarczyk (Tupungato) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:015_Christmas_gingerbread_cookies_in_Austria_-_Austrian_Christmas_food.jpg |
+| kuvat/hallstatt-talvella.jpg | Daniela Castro | CC0 | https://commons.wikimedia.org/wiki/File:Winter_town_(Unsplash).jpg |
+| kuvat/punaiset-ladot-talvella.jpg | Ximonic (Simo Räsänen) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Agricultural_buildings_of_Nedre_P%C3%A5vals_and_P%C3%A5vals_over_Voutilanlaakso_in_Yl%C3%A4st%C3%B6,_Vantaa,_Finland,_2022_December.jpg |
+| kuvat/lumiukot.jpg | Greg Schmit | Public domain | https://commons.wikimedia.org/wiki/File:Snowman_pictures.jpg |
+| kuvat/punainen-mokki.jpg | Zejo | Public domain | https://commons.wikimedia.org/wiki/File:Sattmark.jpg |
+| kuvat/juhannuskokko.jpg | Ninara | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Midsummer_in_Kilpisj%C3%A4rvi,_Lapland_(52222783091).jpg |
+| kuvat/kukkaniitty.jpg | Vitkal | Public domain | https://commons.wikimedia.org/wiki/File:MedlaneckeKopce01.jpg |
+| kuvat/laituri.jpg | Bengt Nyman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Brygga_p%C3%A5_Kjellsudd.jpg |
+| kuvat/mustikoita-metsassa.jpg | janetgraham84new | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus,_Bilberry,_Carreg_Lusog,_North_Wales,_Aug_2022.jpg |
+| kuvat/kuumailmapallo.jpg | Bryan Kennedy | Public domain | https://commons.wikimedia.org/wiki/File:Balloon_free_image.jpg |
+| kuvat/saaristo.jpg | Jukka from HELSINKI, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sulkaniemi_(527799974).jpg |
+| kuvat/rantakalliot.jpg | Jukka from HELSINKI, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sulkaniemi_(527892483).jpg |
