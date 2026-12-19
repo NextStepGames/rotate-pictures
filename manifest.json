@@ -143,7 +143,9 @@
     {"date": "2026-12-16", "picture": "koivikko-talvella"},
     {"date": "2026-12-17", "picture": "tunturipollo"},
     {"date": "2026-12-18", "picture": "tunturipollo-auringossa"},
-    {"date": "2026-12-19", "picture": "punatulkku-lumessa"}
+    {"date": "2026-12-19", "picture": "punatulkku-lumessa"},
+    {"date": "2026-12-24", "picture": "joulukoristeet"},
+    {"date": "2026-12-25", "picture": "kynttilat"}
   ],
   "weekly": [
     {"week": "2026-W49", "pictures": ["linnunrata", "hoyryveturi", "tulppaanit", "meduusa", "tulivuori"]},
