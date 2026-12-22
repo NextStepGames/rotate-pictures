@@ -243,7 +243,8 @@
     {"id": "Japani_Kirsikankukat", "file": "kuvat/maailma/Japani_Kirsikankukat.jpg", "name": "Kirsikankukat", "author": "Yiannis Theologos Michellis", "source": "Wikimedia Commons", "license": "CC0"},
     {"id": "Japani_Shirakawa", "file": "kuvat/maailma/Japani_Shirakawa.jpg", "name": "Shirakawa-gō", "author": "Raita Futo from Tokyo, Japan", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
     {"id": "Japani_Lumiapinat", "file": "kuvat/maailma/Japani_Lumiapinat.jpg", "name": "Lumiapinat", "author": "azkin", "source": "Wikimedia Commons", "license": "CC BY 2.0"},
-    {"id": "Japani_Kioto", "file": "kuvat/maailma/Japani_Kioto.jpg", "name": "Kioto", "author": "ChubbyWimbus (wikivoyage)", "source": "Wikimedia Commons", "license": "Public domain"}
+    {"id": "Japani_Kioto", "file": "kuvat/maailma/Japani_Kioto.jpg", "name": "Kioto", "author": "ChubbyWimbus (wikivoyage)", "source": "Wikimedia Commons", "license": "Public domain"},
+    {"id": "Turkki_Istanbul", "file": "kuvat/maailma/Turkki_Istanbul.jpg", "name": "Istanbul", "author": "Hunanuk", "source": "Wikimedia Commons", "license": "CC0"}
   ],
   "daily": [
     {"date": "2026-12-01", "picture": "pollo"},

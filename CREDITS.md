@@ -206,3 +206,4 @@ Kaikki kuvat: Wikimedia Commons, rajattu neliöksi ja pienennetty 1024 × 1024.
 | kuvat/maailma/Japani_Shirakawa.jpg | Raita Futo from Tokyo, Japan | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Winter_in_Shirakawa-go_(51815451686).jpg |
 | kuvat/maailma/Japani_Lumiapinat.jpg | azkin | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Japanese_Macaque_Onsen_Day_2015.jpg |
 | kuvat/maailma/Japani_Kioto.jpg | ChubbyWimbus (wikivoyage) | Public domain | https://commons.wikimedia.org/wiki/File:Daigo-ji_in_autumn,_Kyoto.jpg |
+| kuvat/maailma/Turkki_Istanbul.jpg | Hunanuk | CC0 | https://commons.wikimedia.org/wiki/File:Fatihistanbul.jpg |
